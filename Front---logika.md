@@ -1,4 +1,4 @@
-To do (API w Node.js || Java):
+To do (API in `Node.js || Java`):
 * [ ] logowanie
 * [ ] CRUD dla doktora:
   * [ ] dodawanie pacjenta,
