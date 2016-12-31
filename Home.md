@@ -5,6 +5,4 @@
 
 ##Design
 2 widoki: lekarza, doktora + logowanie.
-front-end -- [[logika|front_logika]]:
-
-front_logika: 
+front-end -- [[logika|Front - logika]]:
